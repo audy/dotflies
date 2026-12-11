@@ -1,4 +1,4 @@
-theme = Nord
+theme = dark:nord-dark,light:nord-light
 
 font-family = Mononoki Nerd Font Mono Regular
 font-size = 14
@@ -13,13 +13,10 @@ clipboard-paste-protection = false
 window-padding-x = 12
 window-padding-y = 12,12
 
-cursor-color = #C5A7F2
 cursor-style = block
 
 shell-integration-features = no-cursor
 
-selection-background = #92B3F4
-selection-foreground = #181824
 keybind = shift+enter=text:\n
 
 # uncomment this if ghostty decides to intercept ctrl-b again...
