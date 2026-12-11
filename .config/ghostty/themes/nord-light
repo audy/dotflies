@@ -1,0 +1,24 @@
+# Nord on snow storm; accents darkened to stay readable on #d8dee9
+# (same values as the light palette in config.nvim)
+palette = 0=#3b4252
+palette = 1=#b04a55
+palette = 2=#557340
+palette = 3=#8a6418
+palette = 4=#4b6e9a
+palette = 5=#8e5e88
+palette = 6=#2e7084
+palette = 7=#8c95a6
+palette = 8=#4c566a
+palette = 9=#b04a55
+palette = 10=#557340
+palette = 11=#8a6418
+palette = 12=#3d5f8c
+palette = 13=#8e5e88
+palette = 14=#387270
+palette = 15=#eceff4
+background = #d8dee9
+foreground = #2e3440
+cursor-color = #8f6bd0
+cursor-text = #eceff4
+selection-background = #92b3f4
+selection-foreground = #181824
