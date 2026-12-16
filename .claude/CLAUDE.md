@@ -1,5 +1,9 @@
 # austin's claude config
 
+@~/.claude/memory/machine.md
+
+## General
+
 * Py: flask/polars/altair/sqlalchemy. `uv` + venv (`uv venv` if none). do not use global. imports go at the top unless there's a good reason not to. Do not use system python. Create a new venv if needed.
 * Bio: onecodex/needletail (FASTX), onecodex/taxonomy for taxonomy. See `/taxonomy` skill for more.
 * Shell: miller (CSV), kuva (term plots).
