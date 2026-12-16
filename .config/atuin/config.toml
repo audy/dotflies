@@ -23,7 +23,7 @@ auto_sync = true
 # update_check = true
 
 ## address of the sync server
-# sync_address = "https://api.atuin.sh"
+sync_address = "https://atuin.austinfanclub.com"
 
 ## how often to sync history. note that this is only triggered when a command
 ## is ran, so sync intervals may well be longer
@@ -144,3 +144,6 @@ autostart = true
 # 
 # Set commands that should be totally stripped and ignored from stats
 #common_prefix = ["sudo"]
+
+[threads]
+capture = true
