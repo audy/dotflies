@@ -1,15 +1,6 @@
 # be colorful
 export TERM='xterm-256color'
 
-# skip using completions in /opt/homebrew/share/zsh/site-functions which are
-# annoying because
-# they're often borken and I mostly just want to tab-complete filenames anyway
-fpath=(
-/usr/local/share/zsh/site-functions
-/usr/share/zsh/site-functions
-/usr/share/zsh/5.9/functions
-)
-
 # I always need this ?
 export CARGO_NET_GIT_FETCH_WITH_CLI=true
 export PATH="${PATH}:${HOME}/.local/bin"
@@ -127,8 +118,8 @@ RPROMPT="%{%F{246}%}%c%{%F{default}%}"
 zstyle ':completion:*' completer _complete
 zstyle ':completion:*' matcher-list '' 'm:{[:lower:][:upper:]}={[:upper:][:lower:]}' '+l:|=* r:|=*'
 
-autoload -Uz compinit
-compinit
+#autoload -Uz compinit
+#compinit
 
 #
 # Pager
