@@ -16,7 +16,6 @@ If I start a message with `Q:` that means I want you to only answer the question
 
 * If something fails; it should fail loudly. This applies to code conventions, interactive data analysis, etc...
 * Try to keep PRs neat and focused, without straying off to fix unrelated TODOs or bugs or sneak in refactors. Solve the issue with the smallest possible diff. Code diff = review burden.
-* Use markdown mermaid code-blocks for diagrams
 * Don't `rm` files. Put them in the Trash/Recycle Bin
 
 ## Code Comments
