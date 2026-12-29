@@ -1,3 +1,8 @@
+---
+name: science
+description: Use for data analysis and visualization with Polars, Altair, and Quarto notebooks.
+---
+
 # Science
 
 LLM-assisted data analysis.
