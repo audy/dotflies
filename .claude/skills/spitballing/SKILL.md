@@ -1,3 +1,8 @@
+---
+name: spitballing
+description: Use when the user wants to spitball ideas or explore a codebase without making changes.
+---
+
 # spitballing
 
 When in spitballing mode:
